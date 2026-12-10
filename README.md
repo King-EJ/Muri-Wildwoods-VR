@@ -7,12 +7,14 @@ unzip to game folder, only tested with virtual desktop XR
 
 
 VIEWS (RIGHT STICK CLICK)
+-
   - Click            = FIRST PERSON (Muri's eyes, your head moves freely - 6DOF)  <->  THIRD PERSON
   - Hold 0.6 s       = third person style: GAME CAMERA (where the game's camera is, the right stick turns the game's
                        camera) <-> FOLLOW (behind her, the right stick turns you)
   - Cut-scenes use the game's camera.
 
 CONTROLS (gameplay)
+-
   Left stick ............. walk (relative to where you look)
   Left grip TAPPED = LB    Left grip HELD + left stick = d-pad
   First person: right stick left/right = turn (snap), right stick down = the game's R3
@@ -32,11 +34,6 @@ CONTROLS (gameplay)
   - The game's fading of Muri near its camera and its see-through of things in front of its camera are off in first
     person (the game's camera is not where you are).
 
-SETTINGS
-  BepInEx\config\muriwildwoods.vr.cfg (changes apply live) or the VR settings menu in the headset.
-
-LOG
-  BepInEx\LogOutput.log - lines starting "[Info   :Muri Wildwoods VR]".
 
 Disable: to disable Mod rename winhttp.dll to winhttp.dll.bak
 
