@@ -1,6 +1,10 @@
 MURI WILDWOODS VR - v0.1.2
 ==========================
 
+Install
+-
+unzip to game folder, only tested with virtual desktop XR
+
 
 VIEWS (RIGHT STICK CLICK)
   - Click            = FIRST PERSON (Muri's eyes, your head moves freely - 6DOF)  <->  THIRD PERSON
